@@ -9,13 +9,13 @@ Predict the target variable `Irrigation_Need` with three classes: Low, Medium, H
 Data preprocessing and cleaning, Ordinal Encoding for categorical features, Feature scaling using StandardScaler, Handling class imbalance using SMOTE, Class Weights, and Target smoothing. Training multiple models including CatBoost Classifier and Deep Neural Network (Keras). Hyperparameter tuning with early stopping and generating submission file in the required Kaggle format.
 
 ## 🛠 Technologies Used
-Python, Pandas, NumPy, Scikit-learn, CatBoost, TensorFlow/Keras, Imbalanced-learn (SMOTE).
+Python, Pandas, NumPy, Scikit-learn, TensorFlow/Keras, Imbalanced-learn (SMOTE).
 
 ## 📁 Project Structure
-Predicting-Irrigation-Need/ with data_preprocessing.py, model_catboost.py, model_nn.py, submission.csv, README.md, requirements.txt.
+Predicting-Irrigation-Need/ with model_nn.py, submission.csv, README.md.
 
 ## 🏁 Submission Format
 id,Irrigation_Need → 630000,Low | 630001,High | 630002,Low
 
 ## 🚀 Key Learnings
-Handling highly imbalanced multi-class data, optimizing for Balanced Accuracy (0.96211 achieved), comparing Gradient Boosting vs Deep Learning on tabular data, and effective preprocessing for Kaggle competitions.
+Handling highly imbalanced multi-class data, optimizing for Balanced Accuracy (0.96211 achieved),  Deep Learning on tabular data, and effective preprocessing for Kaggle competitions.
